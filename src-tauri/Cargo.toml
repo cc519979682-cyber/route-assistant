@@ -4,7 +4,7 @@ version = "0.4.0"
 description = "A safe routing-rule assistant for OpenWrt proxy plugins"
 authors = ["Route Assistant Contributors"]
 edition = "2024"
-license = "MIT"
+license-file = "../LICENSE"
 repository = "https://github.com/cc519979682-cyber/route-assistant"
 
 [lib]

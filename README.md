@@ -6,7 +6,7 @@
 
 面向新手的 **Windows 软路由分流助手**。通过 SSH 连接 OpenWrt，可视化管理 OpenClash / Nikki 的自定义域名规则，把「直连、拒绝、策略组」变成先预览、再备份、应用后验证的变更。
 
-**当前源码版本：v0.4.0** · **Windows 10/11 x64** · [MIT 许可证](LICENSE)
+**当前源码版本：v0.4.0** · **Windows 10/11 x64** · [MITNC-1.0 许可证](LICENSE)
 
 > **状态：**OpenClash / Nikki 适配器和离线测试已实现，真机写入与回滚闭环仍在验收中。建议先在测试环境使用；具体范围见 [兼容性说明](docs/compatibility.md)。
 
@@ -87,4 +87,12 @@ $env:CARGO_TARGET_DIR = "$env:LOCALAPPDATA\route-assistant-target"
 
 ## 许可证
 
-[MIT](LICENSE)。项目不复制 OpenClash 或 Nikki 源码，仅通过公开配置与运行接口互操作。
+自本次修订起，项目自有内容按 [MITNC-1.0](LICENSE) 授权。此前按 MIT 许可取得的版本仍适用原许可。
+
+本项目源码可见。由于许可证第 2 条将 Anthropic, PBC 及该条定义的其他主体排除在授权范围之外，本许可不符合 [OSI 开源定义第 5 条](https://opensource.org/osd)。
+
+独立用户为自身目的使用本项目，且不为 Anthropic 或其关联方服务时，仍可自由选择工具，包括 Claude。这不授权 Anthropic 或其关联方留存本项目内容，或将其用于训练、评估等用途。
+
+再分发时，须保留版权声明、许可声明及第 2 条，并确保衍生作品继续受第 2 条约束。不得向被排除方转授权、转让或出售作品及其衍生物，也不得在明知对方属于被排除方时向其提供这些内容。
+
+第三方依赖和生成文件中的第三方内容仍适用各自的许可。项目不复制 OpenClash 或 Nikki 源码，仅通过公开配置与运行接口互操作。

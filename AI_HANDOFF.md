@@ -78,4 +78,4 @@ npm run tauri build
 
 ## 8. 许可证
 
-MIT。不复制 OpenClash/Nikki 源码，仅通过公开配置与运行接口互操作。
+项目自有内容采用 [MITNC-1.0](LICENSE)，适用范围见 [README](README.md#许可证)。保留第三方许可及版权声明。不复制 OpenClash/Nikki 源码，仅通过公开配置与运行接口互操作。
